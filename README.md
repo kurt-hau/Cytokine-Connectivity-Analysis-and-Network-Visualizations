@@ -1,0 +1,1 @@
+This work is an extension of my research on Long Covid disease, using cytokine data. Cytokines offer biological markers of immune system activity. Long COVID is believed to involve chronic inflammation or an overactive immune response after the virus has cleared. Dense cytokine networks can help us distinguish recovered vs. non-recovered patients
